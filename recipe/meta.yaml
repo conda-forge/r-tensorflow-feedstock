@@ -3,7 +3,7 @@
 
 package:
   name: r-tensorflow
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e63a87c5077bfbd1aa1f6d276dc625f30c4662ebd36d86726c30d2d5749b31c1
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
